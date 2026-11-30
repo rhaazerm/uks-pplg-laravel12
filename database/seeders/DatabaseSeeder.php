@@ -25,10 +25,34 @@ class DatabaseSeeder extends Seeder
         ]);
 
         // Data Awal Siswa sesuai soal
-        $s1 = Siswa::create(['nama' => 'Rakha Azhar', 'kelas' => 'XI-C PPLG', 'jurusan' => 'PPLG', 'jenis_kelamin' => 'Laki-laki', 'no_hp' => '082158546587']);
+        $s1 = Siswa::create([
+            'nama' => 'Ahmad Fauzan',
+            'kelas' => 'XI PPLG 1',
+            'jurusan' => 'PPLG',
+            'jenis_kelamin' => 'Laki-laki',
+            'no_hp' => '081234567890',
+        ]);
+        $s2 = Siswa::create([
+            'nama' => 'Rizky Pratama',
+            'kelas' => 'XI PPLG 2',
+            'jurusan' => 'PPLG',
+            'jenis_kelamin' => 'Laki-laki',
+            'no_hp' => '081234567890',
+        ]);
+        $s3 = Siswa::create([
+            'nama' => 'Dinda Putri',
+            'kelas' => 'XI PPLG 2',
+            'jurusan' => 'PPLG',
+            'jenis_kelamin' => 'Perempuan',
+            'no_hp' => '081234567890',
+        ]);
+        $s4 = Siswa::create(['nama' => 'Rakha Azhar', 'kelas' => 'XI-C PPLG', 'jurusan' => 'PPLG', 'jenis_kelamin' => 'Laki-laki', 'no_hp' => '082158546587']);
+        
 
         // Data Awal Obat sesuai soal
         $o1 = Obat::create(['nama_obat' => 'Paracetamol', 'kategori' => 'Obat Demam', 'jumlah_stok' => 50, 'satuan' => 'tablet', 'tanggal_kadaluarsa' => '2027-12-31']);
+        $o2 = Obat::create(['nama_obat' => 'Antasida', 'kategori' => 'Obat Maag', 'jumlah_stok' => 30, 'satuan' => 'tablet', 'tanggal_kadaluarsa' => '2027-12-31']);
+        $o3 = Obat::create(['nama_obat' => 'Plester Luka', 'kategori' => 'Perlengkapan P3K', 'jumlah_stok' => 100, 'satuan' => 'pcs', 'tanggal_kadaluarsa' => '2027-12-31']);
 
         // Contoh 1 Kunjungan awal
         Kunjungan::create([
